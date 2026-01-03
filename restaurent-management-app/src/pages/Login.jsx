@@ -15,11 +15,13 @@ function Login() {
     } else if (email === "customer@gmail.com" && password === "customer1234") {
       login("customer");
       navigate("/customer/dashboard");
+    }else{
+      alert("Invalid Email or Password");
     }
   }
 
   return (
-    <div>
+    <div className="login-container">
       <h2>Login</h2>
       <input
         type="email"

@@ -26,7 +26,7 @@ const AddRestaurantForm = ({ setRestaurants }) => {
   };
 
   return (
-    <div>
+    <div className="form-card">
       <h3>Add Restaurant</h3>
       <input
         placeholder="Name"

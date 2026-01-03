@@ -11,12 +11,12 @@ function CustomerDashboard() {
   }, []);
 
   return (
-    <>
+    <div className="dashboard">
       <Filters data={data} setRestaurants={setDataState} />
       {data.map((el) => (
         <RestaurantCard key={el.restaurantID} data={el} />
       ))}
-    </>
+    </div>
   );
 }
 export default CustomerDashboard;

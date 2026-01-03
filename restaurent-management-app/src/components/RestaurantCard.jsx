@@ -3,7 +3,7 @@ const RestaurantCard=({data, isAdmin, handleDelete})=>{
     const navigate=useNavigate();
 
     return (
-        <div>
+        <div className='card'> 
             <img src={data.image} width="200"/>
             <h4>{data.restaurantName}</h4>
             <p>{data.address}</p>
@@ -11,7 +11,7 @@ const RestaurantCard=({data, isAdmin, handleDelete})=>{
             <p>{data.parkingLot ? "Parking Available" : "No Parking"}</p>
 
             {isAdmin && (
-                <>
+                <div className='card-buttons'>
                 <button onClick={()=>
                     navigate("/admin/restaurants/update",{state:data})
                 }
@@ -19,7 +19,7 @@ const RestaurantCard=({data, isAdmin, handleDelete})=>{
                     Update
                 </button>
                 <button onClick={()=>handleDelete(data.restaurantID)}>Delete</button>
-                </>
+                </div>
             )}
         </div>
     );

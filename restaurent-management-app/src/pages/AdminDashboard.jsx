@@ -18,7 +18,7 @@ function AdminDashboard() {
   };
 
   return (
-    <>
+    <div className='dashboard'>
       <AddRestaurantForm setRestaurants={setRestaurants} />
       <Filters data={data} setRestaurants={setRestaurants} />
       {data.map((el) => (
@@ -29,7 +29,7 @@ function AdminDashboard() {
           handleDelete={handleDelete}
         />
       ))}
-    </>
+    </div>
   );
 }
 export default AdminDashboard;
